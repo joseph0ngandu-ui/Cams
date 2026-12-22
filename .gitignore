@@ -1,6 +1,7 @@
 # Cams — .gitignore
 
 # ── Build artifacts ──────────────────────────────────────────────────────────
+aqtinstall.log
 build/
 build-*/
 build-plugin/
